@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="avatar1Title">
+  <title id="avatar1Title">Donor avatar</title>
+  <defs>
+    <linearGradient id="avatarGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff6b6b" />
+      <stop offset="100%" stop-color="#c92a2a" />
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="#fff" stroke="url(#avatarGrad)" stroke-width="4" />
+  <circle cx="60" cy="44" r="18" fill="#f8f1f1" stroke="rgba(0,0,0,0.12)" stroke-width="2" />
+  <path fill="#f8f1f1" stroke="rgba(0,0,0,0.12)" stroke-width="2" d="M40 86c0-12 10-22 20-22s20 10 20 22" />
+</svg>

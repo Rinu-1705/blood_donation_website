@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blood_Donation_website</title>
+  <meta name="description" content="BloodConnect is a compassionate community-driven platform making it easy to find donation centers, book appointments, and share stories that inspire." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="BloodConnect Home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="brandGradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ff6b6b" />
+                <stop offset="100%" stop-color="#c92a2a" />
+              </linearGradient>
+            </defs>
+            <path fill="url(#brandGradient)" d="M12 2C8.1 7 5 10.3 5 13.5c0 4.1 3.4 7.5 7.5 7.5S20 17.6 20 13.5C20 10.3 16.9 7 12 2z" />
+            <path fill="#fff" d="M12 8.5a3 3 0 0 1 3 3c0 1.7-1.3 3-3 3s-3-1.3-3-3a3 3 0 0 1 3-3z" />
+          </svg>
+        </span>
+        <span class="brand-name">BloodConnect</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#why" class="nav-link">Why Donate</a>
+        <a href="#how" class="nav-link">How It Works</a>
+        <a href="#find" class="nav-link">Find a Center</a>
+        <a href="#register" class="nav-link">Register</a>
+        <a href="#stories" class="nav-link">Stories</a>
+        <a href="#events" class="nav-link">Events</a>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="Hero section">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Donate Blood, <span class="highlight">Save Lives</span></h1>
+          <p class="lead">
+            Join a community that shows up for one another. Booking an appointment takes minutes, and each donation can impact up to three lives.
+          </p>
+          <div class="hero-cta">
+            <a class="btn-primary" href="#register">Book an Appointment</a>
+            <a class="btn-secondary" href="#why">Why Donate?</a>
+          </div>
+          <ul class="hero-features" aria-label="Key benefits">
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 5.15 9.69 6.26 10.67a1.02 1.02 0 0 0 1.48 0C13.85 18.69 19 14.25 19 9c0-3.87-3.13-7-7-7z" />
+                  <path fill="#fff" d="M9.5 9.5a2.5 2.5 0 0 1 5 0c0 1.38-1.12 2.5-2.5 2.5S9.5 10.88 9.5 9.5z" />
+                </svg>
+              </span>
+              <span>Safe & trusted process</span>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.25a2.25 2.25 0 1 1 0-4.5 2.25 2.25 0 0 1 0 4.5z" />
+                </svg>
+              </span>
+              <span>Find centers near you</span>
+            </li>
+            <li>
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" d="M4 4h16v2H4zm0 6h10v2H4zm0 6h16v2H4z" />
+                </svg>
+              </span>
+              <span>Community stories & support</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-card">
+            <div class="hero-card__graphic">
+              <img class="hero-illustration" src="https://images.unsplash.com/photo-1584467735876-971c99fb25b7?auto=format&fit=cover&w=1200&q=80" alt="Blood donation drive" />
+            </div>
+            <div class="hero-card__meta">
+              <p class="meta-label">Next blood drive</p>
+              <p class="meta-value">Friday, May 18 · 10 AM - 4 PM</p>
+              <p class="meta-detail">Community Health Center • 88 Maple Ave</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="why" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="why-heading">Why Donate?</h2>
+          <p class="section-subtitle">Every donation creates hope and sustains life for families, friends, and neighbors.</p>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M12 2C8.1 2 5 5.1 5 9c0 5.2 6.4 10.5 6.7 10.8a1 1 0 0 0 1.6 0C12.6 19.5 19 14.2 19 9c0-3.9-3.1-7-7-7z" />
+                <path fill="#fff" d="M9.5 9.5a2.5 2.5 0 0 1 5 0c0 1.4-1.1 2.5-2.5 2.5S9.5 10.9 9.5 9.5z" />
+              </svg>
+            </div>
+            <h3>It’s always needed</h3>
+            <p>Hospitals require blood for surgeries, emergency care, chronic conditions, and childbirth. Your donation is a vital resource.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M12 2L4 5v6c0 5.5 3.8 10.7 8 12 4.2-1.3 8-6.5 8-12V5l-8-3z" />
+                <path fill="#fff" d="M10 9h4v2h-4zm0 3h4v2h-4z" />
+              </svg>
+            </div>
+            <h3>Safe & controlled</h3>
+            <p>Each donation is screened, tested, and handled by trained professionals to ensure your safety and the recipients’ safety.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M9 21h6v-2H9v2zm7.4-8.6l1.4-1.4c1.1-1.1 1.1-2.9 0-4L14 4.6c-.8-.8-2-.8-2.8 0L9.2 7.6l2.8 2.8 2.4 2.4z" />
+              </svg>
+            </div>
+            <h3>Feel empowered</h3>
+            <p>Giving blood is a simple way to make a measurable impact. Most donors are in and out within an hour.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-soft" id="how" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="how-heading">How It Works</h2>
+          <p class="section-subtitle">From registration to recovery, we guide you every step of the way.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h3>Register or log in</h3>
+              <p>Create a donor profile, share your blood type, and choose an appointment time that works for you.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h3>Visit a center</h3>
+              <p>Arrive refreshed, bring your ID, and enjoy a friendly check-in process. Our teams are here to support you.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h3>Donate & rest</h3>
+              <p>The actual donation takes about 10 minutes. Stay for refreshments while your body begins replenishing.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h3>Track your impact</h3>
+              <p>We’ll send updates on how your donation helped and what drives are coming up near you.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="find" aria-labelledby="find-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="find-heading">Find a Center</h2>
+          <p class="section-subtitle">Locate convenient donation drives, blood banks, and community events near you.</p>
+        </div>
+
+        <div class="search-card">
+          <form id="location-form" aria-label="Search donation centers">
+            <label class="visually-hidden" for="location">Search by city or zip code</label>
+            <div class="input-group">
+              <input id="location" name="location" type="search" placeholder="Enter city or ZIP code" required />
+              <button type="submit" class="btn-primary">Search</button>
+            </div>
+          </form>
+
+          <div class="map-placeholder" id="map" aria-label="Map of nearby donation centers">
+            <div class="map-overlay">
+              <p><strong>Map preview</strong> — search to load nearby centers.</p>
+            </div>
+          </div>
+
+          <div class="location-results" id="location-results" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-soft" id="register" aria-labelledby="register-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="register-heading">Register as a Donor</h2>
+          <p class="section-subtitle">It takes just a few minutes to join the community and book your first appointment.</p>
+        </div>
+
+        <div class="form-grid">
+          <form id="donor-form" class="card form-card" aria-label="Donor registration form">
+            <div class="form-row">
+              <label for="fullName">Full name</label>
+              <input id="fullName" name="fullName" type="text" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email address</label>
+              <input id="email" name="email" type="email" placeholder="jane@example.com" required />
+            </div>
+            <div class="form-row">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" placeholder="(555) 123-4567" required />
+            </div>
+            <div class="form-row">
+              <label for="bloodType">Blood type</label>
+              <select id="bloodType" name="bloodType" required>
+                <option value="" disabled selected>Select blood type</option>
+                <option value="O+">O+</option>
+                <option value="O-">O-</option>
+                <option value="A+">A+</option>
+                <option value="A-">A-</option>
+                <option value="B+">B+</option>
+                <option value="B-">B-</option>
+                <option value="AB+">AB+</option>
+                <option value="AB-">AB-</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="appointment">Preferred appointment</label>
+              <input id="appointment" name="appointment" type="datetime-local" required />
+            </div>
+            <div class="form-row form-row--full">
+              <label for="notes">Notes (optional)</label>
+              <textarea id="notes" name="notes" rows="4" placeholder="Share preferences or accessibility needs"></textarea>
+            </div>
+            <div class="form-row form-actions">
+              <button type="submit" class="btn-primary">Submit & Book</button>
+              <div class="form-note" aria-live="polite"></div>
+            </div>
+          </form>
+
+          <div class="form-info">
+            <h3>What to expect</h3>
+            <ul>
+              <li>Bring a photo ID and eat a healthy meal beforehand.</li>
+              <li>You’ll rest for 10–15 minutes after donating with refreshments available.</li>
+              <li>We’ll send a confirmation email and appointment reminder.</li>
+            </ul>
+            <p class="small">Your information is kept private and used only to schedule your donation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stories" aria-labelledby="stories-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="stories-heading">Success Stories</h2>
+          <p class="section-subtitle">Real stories from donors and recipients who have been touched by blood donations.</p>
+        </div>
+
+        <div class="grid grid-3 stories-grid">
+          <article class="testimonial card">
+            <img class="testimonial-avatar" src="assets/avatar-1.svg" alt="Donor logo" />
+            <p class="testimonial-quote">"I donated for the first time last year and found out my blood helped three patients. It feels powerful to know we can all be part of the healing process."</p>
+            <div class="testimonial-meta">
+              <span class="testimonial-name">— Miguel, donor</span>
+              <span class="testimonial-tag">Type O+</span>
+            </div>
+          </article>
+          <article class="testimonial card">
+            <img class="testimonial-avatar" src="assets/avatar-1.svg" alt="Recipient logo" />
+            <p class="testimonial-quote">"After my surgery, I needed blood. The donor who gave did not know me, but their choice saved my recovery. I’ll donate every chance I get."</p>
+            <div class="testimonial-meta">
+              <span class="testimonial-name">— Ava, recipient</span>
+              <span class="testimonial-tag">Childbirth recovery</span>
+            </div>
+          </article>
+          <article class="testimonial card">
+            <img class="testimonial-avatar" src="assets/avatar-1.svg" alt="Community logo" />
+            <p class="testimonial-quote">"Our community drive raised enough blood for 150 patients. The pride and togetherness that day reminded me why we keep coming back."</p>
+            <div class="testimonial-meta">
+              <span class="testimonial-name">— Community Health Team</span>
+              <span class="testimonial-tag">Local drive</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section bg-soft" id="events" aria-labelledby="events-heading">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="events-heading">Events &amp; Campaigns</h2>
+          <p class="section-subtitle">Join upcoming drives, awareness campaigns, and community gatherings.</p>
+          <img class="section-illustration" src="https://images.unsplash.com/photo-1523374228107-6e6cd5806b73?auto=format&fit=crop&w=1200&q=80" alt="Community event" />
+        </div>
+
+        <div class="events">
+          <div class="event-card">
+            <div class="event-date" aria-hidden="true">
+              <span class="event-month">May</span>
+              <span class="event-day">18</span>
+            </div>
+            <div class="event-content">
+              <h3>Spring Community Blood Drive</h3>
+              <p>Community Center, 88 Maple Ave • 10 AM – 4 PM</p>
+              <p class="event-tag">Open to all donors; walk-ins welcome.</p>
+            </div>
+          </div>
+          <div class="event-card">
+            <div class="event-date" aria-hidden="true">
+              <span class="event-month">Jun</span>
+              <span class="event-day">02</span>
+            </div>
+            <div class="event-content">
+              <h3>Young Donor Info Session</h3>
+              <p>Online workshop for first-time donors.</p>
+              <p class="event-tag">Learn about eligibility, safety, and what to expect.</p>
+            </div>
+          </div>
+          <div class="event-card">
+            <div class="event-date" aria-hidden="true">
+              <span class="event-month">Jul</span>
+              <span class="event-day">09</span>
+            </div>
+            <div class="event-content">
+              <h3>Neighborhood Drive &amp; BBQ</h3>
+              <p>Parkside Pavilion • 9 AM – 2 PM</p>
+              <p class="event-tag">Donors get a free meal and raffle entry.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h3>BloodConnect</h3>
+        <p>We are a community-powered platform supporting safe, reliable blood donations and helping donors make an impact.</p>
+        <p class="small">© <span id="year"></span> BloodConnect. All rights reserved.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick links</h4>
+        <ul class="footer-links">
+          <li><a href="#why">Why Donate</a></li>
+          <li><a href="#find">Find a Center</a></li>
+          <li><a href="#register">Register</a></li>
+          <li><a href="#events">Events</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul class="footer-links">
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Terms</a></li>
+          <li><a href="#">Contact us</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
